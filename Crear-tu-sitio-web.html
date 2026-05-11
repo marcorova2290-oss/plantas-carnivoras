@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarnívoraX | Plantas Carnívoras Exclusivas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2d5016;
+            --accent: #7cb518;
+            --dark: #1a1a1a;
+            --light: #f5f5f5;
+            --white: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; color: var(--dark); line-height: 1.6; }
+        header { background: var(--white); box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+        nav { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+        .logo span { color: var(--accent); }
+        nav ul { display: flex; gap: 2rem; list-style: none; }
+        nav a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--accent); }
+        .hero { background: linear-gradient(135deg, var(--primary), #3a6b1c); color: var(--white); padding: 6rem 2rem; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; opacity: 0.9; }
+        .btn { display: inline-block; background: var(--accent); color: var(--white); padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 600; transition: 0.3s; border: none; cursor: pointer; }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(124,181,24,0.4); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        .section-title { text-align: center; font-size: 2.5rem; color: var(--primary); margin-bottom: 3rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+        .card { background: var(--white); border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.08); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+        .card img { width: 100%; height: 250px; object-fit: cover; }
+        .card-content { padding: 1.5rem; }
+        .card h3 { color: var(--primary); margin-bottom: 0.5rem; }
+        .price { font-size: 1.5rem; font-weight: 700; color: var(--accent); margin: 1rem 0; }
+        .about { background: var(--light); }
+        .contact { text-align: center; }
+        .whatsapp-float { position: fixed; bottom: 30px; right: 30px; background: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; text-decoration: none; box-shadow: 0 5px 15px rgba(0,0,0,0.3); z-index: 100; }
+        footer { background: var(--dark); color: var(--white); text-align: center; padding: 2rem; }
+        @media (max-width: 768px) { 
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Carnívora<span>X</span></div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>Plantas Carnívoras Exclusivas</h1>
+        <p>Especies únicas para coleccionistas. Directo de La Granja, Alajuela a tu casa</p>
+        <a href="https://wa.me/50600000000?text=Hola!%20Quiero%20info%20de%20las%20plantas%20carnívoras" class="btn">Pedir por WhatsApp</a>
+    </section>
+
+    <section class="container" id="catalogo">
+        <h2 class="section-title">Catálogo Destacado</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e645cf106?w=600" alt="Venus Atrapamoscas">
+                <div class="card-content">
+                    <h3>Venus Atrapamoscas</h3>
+                    <p>Dionaea muscipula. La clásica. Tamaño M.</p>
+                    <div class="price">₡12,000</div>
+                    <a href="https://wa.me/50600000000?text=Quiero%20la%20Venus%20Atrapamoscas" class="btn">Lo quiero</a>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=600" alt="Nepenthes">
+                <div class="card-content">
+                    <h3>Nepenthes Alata</h3>
+                    <p>Planta jarra colgante. Ideal para interiores.</p>
+                    <div class="price">₡18,000</div>
+                    <a href="https://wa.me/50600000000?text=Quiero%20la%20Nepenthes%20Alata" class="btn">Lo quiero</a>
+                </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600" alt="Drosera">
+                <div class="card-content">
+                    <h3>Drosera Capensis</h3>
+                    <p>Rocío del sol. Fácil cuidado para principiantes.</p>
+                    <div class="price">₡8,000</div>
+                    <a href="https://wa.me/50600000000?text=Quiero%20la%20Drosera%20Capensis" class="btn">Lo quiero</a>
+                </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1463154541813-9c9a2b8a6bb7?w=600" alt="Sarracenia">
+                <div class="card-content">
+                    <h3>Sarracenia Purpurea</h3>
+                    <p>Planta trompeta. Edición exclusiva.</p>
+                    <div class="price">₡15,000</div>
+                    <a href="https://wa.me/50600000000?text=Quiero%20la%20Sarracenia" class="btn">Lo quiero</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="nosotros">
+        <div class="container">
+            <h2 class="section-title">¿Por qué CarnívoraX?</h2>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto; font-size: 1.1rem;">
+                Cultivamos especies exclusivas con más de 5 años de experiencia. Cada planta va con guía de cuidados 
+                y garantía de 15 días. Envíos a todo Costa Rica desde La Granja, Alajuela.
+            </p>
+        </div>
+    </section>
+
+    <section class="container contact" id="contacto">
+        <h2 class="section-title">Haz tu pedido</h2>
+        <p>Escríbenos por WhatsApp y te asesoramos. Respondemos en menos de 1 hora.</p>
+        <br>
+        <a href="https://wa.me/50600000000?text=Hola!%20Quiero%20info%20de%20las%20plantas" class="btn">Abrir WhatsApp</a>
+    </section>
+
+    <a href="https://wa.me/50600000000" class="whatsapp-float">💬</a>
+
+    <footer>
+        <p>CarnívoraX © 2026 | La Granja, Alajuela, Costa Rica</p>
+        <p>Envíos a todo el país | Pago por SINPE Móvil</p>
+    </footer>
+</body>
+</html>
